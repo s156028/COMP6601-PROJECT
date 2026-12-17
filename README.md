@@ -25,7 +25,7 @@ This repository holds the code for the COMP6601 course project. The study links 
 
 | File | What it is |
 |---|---|
-| `COMP6601-s156028-Project.ipynb` | The full analysis notebook (data preparation, RQ1-RQ4, figures and tables) |
+| `COMP6601-s156028-Project-2.ipynb` | The full analysis notebook (data preparation, RQ1-RQ4, figures and tables) |
 | `requirements.txt` | Python packages used |
 | `README.md` | This file |
 
